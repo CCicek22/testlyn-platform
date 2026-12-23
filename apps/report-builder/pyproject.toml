@@ -5,7 +5,7 @@ description = "Testlyn report builder — PDF reports + AI summaries. Stub for P
 requires-python = ">=3.13"
 dependencies = [
     "pydantic>=2.10",
-    "pydantic-settings>=2.6",
+    "pydantic-settings>=2.14.2",
     "structlog>=24.4",
     "google-cloud-storage>=2.18",
     "google-cloud-bigquery>=3.27",
